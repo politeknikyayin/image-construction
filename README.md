@@ -54,4 +54,3 @@ Tüm çalıştırmalar sabit ana tohumdan (`20261022`) türetilir. Aynı sürüm
 
 ## Atıf
 
-Çalışmanın künye bilgisi yayımlandığında buraya eklenecektir.
